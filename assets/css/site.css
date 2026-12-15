@@ -692,13 +692,6 @@ main, .ft { overflow-x: clip; }
 .terms li::before { content: ""; position: absolute; left: 3px; top: .78em; width: 7px; height: 7px; border-radius: 50%; background: var(--orange); }
 .terms b { font-weight: 900; }
 .price-cta { margin-top: 32px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
-.lite-link { display: inline-flex; align-items: center; gap: 12px; padding: 16px 24px; border-radius: var(--r-m); background: var(--warm); border: 1px solid #ecdcc6; font-size: 17px; font-weight: 800; line-height: 1.5; transition: transform .25s var(--ease), box-shadow .25s; }
-.lite-link:hover { transform: translateY(-2px); box-shadow: var(--sh-1); }
-.lite-link svg { width: 22px; height: 22px; color: var(--orange-ink); flex: none; }
-.lite-link small { display: block; font-size: 14px; font-weight: 600; color: var(--ink-3); }
-.lite-link .ib { white-space: nowrap; }
-@media (max-width: 420px) { .lite-link { padding: 14px 14px; gap: 9px; font-size: 16px; text-align: left; } .lite-link svg { width: 20px; height: 20px; } }
-@media (max-width: 345px) { .lite-link { padding: 12px 10px; gap: 7px; font-size: 15px; } }
 
 /* ---------- よくあるご質問 ---------- */
 .faq-in { display: grid; gap: clamp(28px, 5vw, 64px); }
