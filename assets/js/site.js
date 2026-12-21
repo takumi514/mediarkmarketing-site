@@ -1,5 +1,5 @@
 /* 株式会社メディアーク ホームページ:全ページ共通の動き
-   (メニューの開け閉め/上の帯の影/出てくる時の動き/画面に入った時だけ映像を流す/スマホの下の帯/お問い合わせの入力の確かめ)
+   (メニューの開け閉め/上の帯の線/画面に入った時だけ映像を流す/スマホの下の帯/お問い合わせの入力の確かめ)
    外には何も送らない。 */
 (function () {
   'use strict';
@@ -32,19 +32,6 @@
     drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
     doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { setMenu(false); btn.focus(); } });
     window.addEventListener('resize', function () { if (window.innerWidth >= 1240 && btn.getAttribute('aria-expanded') === 'true') setMenu(false); });
-  }
-
-  /* ---- 出てくる時の動き ---- */
-  var rv = $$('.rv, .rv-l, .rv-r, .rv-pop');
-  var showAll = function () { rv.forEach(function (el) { el.classList.add('is-in'); }); };
-  if (!('IntersectionObserver' in window) || reduce || /[?&]still=1/.test(location.search)) {
-    showAll();
-  } else {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    rv.forEach(function (el) { io.observe(el); });
-    window.addEventListener('beforeprint', showAll);   /* 印刷の時は、全部出す */
   }
 
   /* ---- 画面に入っている間だけ流す映像(スマホの電池と通信を使いすぎないため) ---- */
