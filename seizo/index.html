@@ -2,13 +2,93 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<!-- 紙(製造の冊子)のQRの行き先。刷った後に行き先を変える時は、下の2か所のURLだけを変える -->
-<meta http-equiv="refresh" content="0; url=https://app.mediarkmarketing.com/demo/standard/">
-<title>株式会社メディアーク</title>
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#0e2240">
+<!-- 製造の動画のページ。紙(冊子など)のQR・前の「説明アニメ」の転送・ホームページのトップから開く。
+     住所(mediarkmarketing.com/seizo)は紙に刷ってあるので変えない。
+     ・動画を差し替える時:同じ名前(seizo.mp4・seizo.jpg)で上書きする。
+     ・別のページに替える時:このファイルを新しいページで上書きする。
+     ・ほかの場所のページへ飛ばす時:<head> に次の1行を入れる(URLを書きかえる)。
+       meta http-equiv="refresh" content="0; url=https://…"
+     料金・お試しの条件は、動画の最後の場面と同じ文。変える時は動画と一緒に直す。
+     nsj.woff2 は、このページに出る字だけの書体。言葉を足したら作り直す(道具は アニメの一覧.md)。 -->
+<title>製造の会社向けの動画｜げんば動画スタジオ｜株式会社メディアーク</title>
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="preload" href="/seizo/seizo.jpg" as="image">
+<style>
+@font-face { font-family: "GS"; src: url("/seizo/nsj.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #0e2240; font: 500 18px/1.7 "GS", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; }
+h1, h2, p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #12305c; outline-offset: 3px; }
+.ib { display: inline-block; }
+.in { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.top .in { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; }
+.name { font-size: 16px; font-weight: 700; white-space: nowrap; }
+.corp { font-size: 14px; white-space: nowrap; }
+h1 { padding: 12px 0; font-size: 22px; line-height: 1.4; font-weight: 800; }
+.film { position: relative; max-width: 920px; margin: 0 auto; aspect-ratio: 16 / 9; background: #0e2240; }
+.film video { display: block; width: 100%; height: 100%; }
+.play { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.play[hidden] { display: none; }
+.play svg { position: absolute; left: 76%; top: 46%; width: 72px; height: 72px; transform: translate(-50%, -50%); }
+.tip { padding-top: 8px; font-size: 16px; color: #3a4a63; }
+.trial { padding-top: 24px; }
+h2 { font-size: 22px; line-height: 1.4; font-weight: 800; }
+.trial p { margin-top: 4px; font-size: 16px; }
+.acts { display: grid; gap: 12px; padding-top: 20px; }
+.btn { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 16px; border: 2px solid #c84e0b; border-radius: 6px; background: #c84e0b; color: #fff; font-weight: 700; line-height: 1.4; text-decoration: none; }
+.btn.line { border-color: #c4cfdd; background: #fff; color: #0e2240; }
+.foot { margin-top: 32px; padding: 16px 0 calc(24px + env(safe-area-inset-bottom)); border-top: 1px solid #dde5ef; font-size: 14px; color: #3a4a63; }
+@media (min-width: 700px) {
+  h1 { font-size: 28px; padding: 16px 0; }
+  .play svg { width: 104px; height: 104px; }
+  .acts { grid-template-columns: 1fr 1fr; }
+  .sp { display: none; }
+}
+/* スマホを横にした時は、動画を画面の高さいっぱいに */
+@media (orientation: landscape) and (max-height: 500px) {
+  .film { width: min(100%, calc(100vh * 16 / 9)); width: min(100%, calc(100svh * 16 / 9)); }
+}
+</style>
 </head>
-<body style="font-family:sans-serif;padding:2rem;font-size:18px;line-height:1.8">
-<p>ページを開いています。<br>開かない時は、<a href="https://app.mediarkmarketing.com/demo/standard/">こちら</a>を押してください。</p>
+<body>
+<header class="top"><div class="in"><span class="name">げんば動画スタジオ</span><span class="corp">株式会社メディアーク</span></div></header>
+<main>
+<div class="in"><h1>製造の会社向けの動画</h1></div>
+<div class="film" id="film">
+<video src="/seizo/seizo.mp4" poster="/seizo/seizo.jpg" width="1280" height="720" controls playsinline preload="none"></video>
+<button class="play" type="button" aria-label="動画を再生する" hidden><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#c84e0b"/><path d="M28 21.5v29a1.5 1.5 0 0 0 2.3 1.3l22-14.5a1.5 1.5 0 0 0 0-2.6l-22-14.5A1.5 1.5 0 0 0 28 21.5z" fill="#fff"/></svg></button>
+</div>
+<div class="in">
+<p class="tip"><span class="ib">約1分30秒・音が出ます。</span><span class="ib sp">横にすると大きく見られます。</span></p>
+<section class="trial">
+<h2>1か月無料のお試し</h2>
+<p><span class="ib">お試しのお申込みは、</span><span class="ib">お電話かホームページから</span></p>
+<p><span class="ib">1社様につき1回。</span><span class="ib">お試しだけで終わる場合、</span><span class="ib">料金はかかりません</span></p>
+<p><span class="ib">続ける場合は</span><span class="ib">月額30,250円(税込)</span></p>
+<div class="acts"><a class="btn" href="tel:0586502761">電話 0586-50-2761</a><a class="btn line" href="/">ホームページを見る</a></div>
+</section>
+</div>
+</main>
+<footer class="foot"><div class="in"><p>株式会社メディアーク</p><p>画面は見本のデータです。<span class="ib">読み上げ VOICEVOX:玄野武宏(CV:ガロ)</span></p></div></footer>
+<script>
+(function () {
+  var v = document.querySelector('#film video'), b = document.querySelector('.play');
+  v.controls = false; b.hidden = false;
+  function on() { b.hidden = true; v.controls = true; }
+  b.addEventListener('click', function () {
+    on();
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});   // 始められない時は、動画のボタンで始めてもらう
+    v.focus({ preventScroll: true });
+  });
+  v.addEventListener('play', on);
+})();
+</script>
 </body>
 </html>
