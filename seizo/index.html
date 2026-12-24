@@ -1,94 +1,88 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#0e2240">
-<!-- 製造の動画のページ。紙(冊子など)のQR・前の「説明アニメ」の転送・ホームページのトップから開く。
+<!-- 製造の会社向けの小さなページ。紙(冊子など)のQR・前の「説明アニメ」の転送・ホームページのトップから開く。
      住所(mediarkmarketing.com/seizo)は紙に刷ってあるので変えない。
-     ・動画を差し替える時:同じ名前(seizo.mp4・seizo.jpg)で上書きする。
-     ・別のページに替える時:このファイルを新しいページで上書きする。
+     ・元は 秘書フォルダの 3_営業/原本/小さなページ/(build.py)。文を直す時は元を直してから、ここにも入れる。
+     ・動画を差し替える時:同じ名前(seizo.mp4・seizo.jpg)で上書きする。動画は軽い版(約8MB)を置く。
      ・ほかの場所のページへ飛ばす時:<head> に次の1行を入れる(URLを書きかえる)。
        meta http-equiv="refresh" content="0; url=https://…"
-     料金・お試しの条件は、動画の最後の場面と同じ文。変える時は動画と一緒に直す。
+       行き先に app.mediarkmarketing.com/demo/standard/ を入れない(アプリがここへ戻すので、行き来をくり返す)。
      nsj.woff2 は、このページに出る字だけの書体。言葉を足したら作り直す(道具は アニメの一覧.md)。 -->
 <title>製造の会社向けの動画｜げんば動画スタジオ｜株式会社メディアーク</title>
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
-<link rel="preload" href="/seizo/seizo.jpg" as="image">
-<style>
-@font-face { font-family: "GS"; src: url("/seizo/nsj.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: #0e2240; font: 500 18px/1.7 "GS", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; }
-h1, h2, p { margin: 0; }
-a { color: inherit; }
-:focus-visible { outline: 3px solid #12305c; outline-offset: 3px; }
-.ib { display: inline-block; }
-.in { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; }
-.top .in { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; }
-.name { font-size: 16px; font-weight: 700; white-space: nowrap; }
-.corp { font-size: 14px; white-space: nowrap; }
-h1 { padding: 12px 0; font-size: 22px; line-height: 1.4; font-weight: 800; }
-.film { position: relative; max-width: 920px; margin: 0 auto; aspect-ratio: 16 / 9; background: #0e2240; }
-.film video { display: block; width: 100%; height: 100%; }
-.play { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
-.play[hidden] { display: none; }
-.play svg { position: absolute; left: 76%; top: 46%; width: 72px; height: 72px; transform: translate(-50%, -50%); }
-.tip { padding-top: 8px; font-size: 16px; color: #3a4a63; }
-.trial { padding-top: 24px; }
-h2 { font-size: 22px; line-height: 1.4; font-weight: 800; }
-.trial p { margin-top: 4px; font-size: 16px; }
-.acts { display: grid; gap: 12px; padding-top: 20px; }
-.btn { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 8px 16px; border: 2px solid #c84e0b; border-radius: 6px; background: #c84e0b; color: #fff; font-weight: 700; line-height: 1.4; text-decoration: none; }
-.btn.line { border-color: #c4cfdd; background: #fff; color: #0e2240; }
-.foot { margin-top: 32px; padding: 16px 0 calc(24px + env(safe-area-inset-bottom)); border-top: 1px solid #dde5ef; font-size: 14px; color: #3a4a63; }
-@media (min-width: 700px) {
-  h1 { font-size: 28px; padding: 16px 0; }
-  .play svg { width: 104px; height: 104px; }
-  .acts { grid-template-columns: 1fr 1fr; }
-  .sp { display: none; }
-}
-/* スマホを横にした時は、動画を画面の高さいっぱいに */
-@media (orientation: landscape) and (max-height: 500px) {
-  .film { width: min(100%, calc(100vh * 16 / 9)); width: min(100%, calc(100svh * 16 / 9)); }
-}
-</style>
+<link rel="preload" href="/seizo/nsj.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/seizo/page.css">
 </head>
 <body>
-<header class="top"><div class="in"><span class="name">げんば動画スタジオ</span><span class="corp">株式会社メディアーク</span></div></header>
+<header class="top"><div class="wrap"><span class="brand">げんば動画<b>スタジオ</b></span><span class="corp">株式会社メディアーク</span></div></header>
 <main>
-<div class="in"><h1>製造の会社向けの動画</h1></div>
-<div class="film" id="film">
-<video src="/seizo/seizo.mp4" poster="/seizo/seizo.jpg" width="1280" height="720" controls playsinline preload="none"></video>
-<button class="play" type="button" aria-label="動画を再生する" hidden><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#c84e0b"/><path d="M28 21.5v29a1.5 1.5 0 0 0 2.3 1.3l22-14.5a1.5 1.5 0 0 0 0-2.6l-22-14.5A1.5 1.5 0 0 0 28 21.5z" fill="#fff"/></svg></button>
-</div>
-<div class="in">
-<p class="tip"><span class="ib">約1分30秒・音が出ます。</span><span class="ib sp">横にすると大きく見られます。</span></p>
-<section class="trial">
-<h2>1か月無料のお試し</h2>
-<p><span class="ib">お試しのお申込みは、</span><span class="ib">お電話かホームページから</span></p>
-<p><span class="ib">1社様につき1回。</span><span class="ib">お試しだけで終わる場合、</span><span class="ib">料金はかかりません</span></p>
-<p><span class="ib">続ける場合は</span><span class="ib">月額30,250円(税込)</span></p>
-<div class="acts"><a class="btn" href="tel:0586502761">電話 0586-50-2761</a><a class="btn line" href="/">ホームページを見る</a></div>
-</section>
-</div>
-</main>
-<footer class="foot"><div class="in"><p>株式会社メディアーク</p><p>画面は見本のデータです。<span class="ib">読み上げ VOICEVOX:玄野武宏(CV:ガロ)</span></p></div></footer>
-<script>
-(function () {
-  var v = document.querySelector('#film video'), b = document.querySelector('.play');
-  v.controls = false; b.hidden = false;
-  function on() { b.hidden = true; v.controls = true; }
-  b.addEventListener('click', function () {
-    on();
-    var p = v.play();
-    if (p && p.catch) p.catch(function () {});   // 始められない時は、動画のボタンで始めてもらう
-    v.focus({ preventScroll: true });
-  });
-  v.addEventListener('play', on);
-})();
-</script>
-</body>
-</html>
+<section class="s hero"><div class="wrap">
+<p class="eyebrow">新しい人が入るたびに、ベテランの手が止まる。</p><h1>教える手間は、動画に。<br>だれが見たかは、記録簿に。</h1><p class="lead">作業をスマホで撮って送ると、字幕と読み上げの下書きが届きます。次の新しい人からは、その動画を見せられます。</p>
+<p class="vlabel">製造の会社向けの動画(1分半)</p>
+<div class="film"><video playsinline preload="none" poster="/seizo/seizo.jpg" src="/seizo/seizo.mp4"></video><button type="button" class="bigplay" aria-label="動画を再生"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#c84e0c" stroke="#fff" stroke-width="4"/><path d="M38 28v40l32-20z" fill="#fff"/></svg></button></div>
+<script>(function(){var f=document.querySelector(".film"),v=f.querySelector("video"),b=f.querySelector(".bigplay");b.addEventListener("click",function(){v.controls=true;v.play();});v.addEventListener("play",function(){v.controls=true;b.style.display="none";});v.addEventListener("ended",function(){b.style.display="";});})();</script>
+<div class="hero-c">
+<p class="free"><b><span class="nw">1か月</span>無料。</b>何もしなければ自動で終わり、料金はかかりません。続ける場合は月額<span class="nw">30,250円(税込)</span>。お試しは1社様につき1回です。</p>
+<div class="btns"><a class="btn" href="tel:0586502761">電話で聞く(0586-50-2761)</a><a class="btn" href="mailto:info@mediarkmarketing.com?subject=%E3%81%92%E3%82%93%E3%81%B0%E5%8B%95%E7%94%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%20%E7%84%A1%E6%96%99%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%AE%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF&amp;body=%E4%BC%9A%E7%A4%BE%E5%90%8D%3A%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%3A%0A%E3%81%8A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%3A%0A"><span>メールでお試しを申し込む<span class="ad">(info@mediarkmarketing.com)</span></span></a></div>
+</div></div></section>
+<section class="s rec"><div class="wrap wide"><div class="r0"><div class="r0t"><h2>だれが、どの動画を見たか。<br>記録簿に残ります。</h2>
+</div><div class="r1 c-seizo"><figure class="full"><div class="shot"><picture><source media="(max-width:899px)" srcset="/seizo/img/seizo-a-sp.jpg"><img src="/seizo/img/seizo-a.jpg" alt="全員の一覧(全部見終わった11人と、まだの3人)" loading="lazy"></picture></div><figcaption>全員の一覧。何本見たか、まだの人はだれかが分かります</figcaption></figure></div></div>
+<div class="r23 c-seizo"><figure class="pop"><div class="shot"><picture><source media="(max-width:899px)" srcset="/seizo/img/seizo-b-sp.jpg"><img src="/seizo/img/seizo-b.jpg" alt="社員1人が見た動画の一覧" loading="lazy"></picture></div><figcaption>1人を押すと、その人が見た動画の一覧が開きます<span class="sp-only">紙とExcelにも出せます。</span></figcaption></figure><figure class="paper"><div class="shot"><img src="/seizo/img/seizo-c.jpg" alt="紙に出した受講状況(動画1本の分)" loading="lazy"></div><figcaption>紙とExcelに出せます</figcaption></figure></div>
+<div class="facts"><div><h4>最後まで見たかが分かる</h4><p>社員ごとの番号で見た時は、動画の長さの95%以上を実際に再生すると「受講済み」になります。早送りや、飛ばした所は数えません。</p></div></div>
+<p class="small cond">1人ずつの記録が自動で残るのは、社員ごとの番号で見た方の分です。<span class="condnote">法律で残す帳簿の代わりにはなりません。</span></p>
+<p class="small sample">画面は見本のデータです。見本の会社とお名前は、すべて架空です。</p>
+</div></section>
+<section class="s"><div class="wrap"><h2>確認の問いも付けられます。</h2><p class="p">動画の最後に確認の問いを付けると、社員の方は、見終わった後にスマホで答えます。問いは会社で決められ、だれが、何問正解したかも、同じ記録簿に入ります。間違えた問いも分かります。</p>
+<div class="qpair"><div class="shot"><img src="/seizo/img/seizo-q1.jpg" alt="スマホに出る確認の問い" loading="lazy"></div><span class="arr" aria-hidden="true">→</span><div class="shot"><img src="/seizo/img/seizo-q2.jpg" alt="記録簿に入った問いの結果" loading="lazy"></div></div>
+</div></section>
+<section class="s pale"><div class="wrap"><h2>撮って送るだけ。<br>直すのは少し。</h2><div class="make-g"><div>
+<figure class="edit"><div class="shot"><img src="/seizo/img/seizo-3.jpg" alt="字幕の付いた編集画面" loading="lazy"></div><figcaption>編集画面</figcaption></figure>
+</div><div>
+<ol class="steps"><li><b>手順1 撮って送る</b> 作業をスマホで撮り、画面から送ります。</li><li><b>手順2 下書きが届く</b> 字幕、読み上げの声、冒頭の間延びの切り取りが、下書きとして届きます。</li><li><b>手順3 少し直して公開</b> 気になる所だけ直して「保存して公開する」を押します。</li></ol>
+<p class="p">社員の方は、会社のQRコードを読み取り、暗証番号を入れて、スマホで見ます。アプリは要りません。</p>
+<p class="p">外国の方は、字幕と読み上げを9か国語に切り替えて見られます。確認の問いは日本語のままです。機械の訳と声なので、大事な所は、その言葉が分かる方に確かめてください。</p>
+<details><summary>切り替えられる9つの言葉</summary><p>英語・ポルトガル語(ブラジル)・中国語(簡体字)・ベトナム語・タガログ語・インドネシア語・スペイン語・ヒンディー語・ベンガル語の9つです。</p></details>
+</div></div></div></section>
+<section class="s" id="start"><div class="wrap"><h2><span class="nw">1か月</span>の無料お試しから、<br>始められます。</h2>
+<table class="tbl">
+<tr><th>月額</th><td>1社で<span class="nw">30,250円(税込)</span>。社員ごとの暗証番号は1,000人まで。初期費用はありません</td></tr>
+<tr><th>お試し</th><td><span class="nw">1か月</span>無料。何もしなければ自動で終わり、料金はかかりません。1社様につき1回です。契約書・ハンコは要りません(最初の画面で利用規約に同意いただきます)</td></tr>
+<tr><th>始め方</th><td>ご連絡 → 会社IDと暗証番号をお届け → <span class="nw">1か月</span>お試し → 続ける場合はお申込み(お試しの最終日までは無料)</td></tr>
+</table>
+<p class="p">最初の1本の撮り方は、ご相談ください。</p>
+<div class="btns"><a class="btn" href="tel:0586502761">電話で聞く(0586-50-2761)</a><a class="btn" href="mailto:info@mediarkmarketing.com?subject=%E3%81%92%E3%82%93%E3%81%B0%E5%8B%95%E7%94%BB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA%20%E7%84%A1%E6%96%99%E3%81%8A%E8%A9%A6%E3%81%97%E3%81%AE%E3%81%8A%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF&amp;body=%E4%BC%9A%E7%A4%BE%E5%90%8D%3A%0A%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E5%90%8D%3A%0A%E3%81%8A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%3A%0A"><span>メールでお試しを申し込む<span class="ad">(info@mediarkmarketing.com)</span></span></a></div>
+<div class="faq">
+<h3>よくある質問</h3>
+<details><summary>パソコンが苦手でも使えますか。</summary><p>撮って送り、画面で確かめて「保存して公開する」を押すだけです。スマホだけでもできます。</p></details>
+<details><summary>社員の方はアプリを入れますか。</summary><p>入れません。会社のQRコードと暗証番号で、スマホで見られます。</p></details>
+<details><summary>問いに間違えた時は。</summary><p>答えは1回で、何問正解したかと、間違えた問いが記録に残ります。教え直すかどうかは、会社でお決めください。</p></details>
+<details class="about"><summary>料金・記録・AIについて</summary><div class="about-in">
+<h4>続けた後にやめる場合</h4>
+<p>月払いは、最低利用期間・違約金はありません。やめたい月の前の月の末日までに、メールか郵送でご連絡ください。</p>
+<h4>確認の問い</h4>
+<p>答えの候補は2〜4つ、1本に10問までです。答えは1回だけです。</p>
+<h4>記録の条件</h4>
+<p>記録が残るのは、社員ごとの番号で見た方の分です。だれが・いつ・どの動画を・どれだけ見たかと、問いの答えが残ります。止める設定はありません。お使いになる前に、社員の方へお知らせください。朝礼などで全員共通の番号を使って見た分は、担当の方が見た人を選んで「みんなで見た」と残せます(使うかどうかは会社で選べます)。</p>
+<h4>ご注意</h4>
+<p>分かるのは「再生した」と「問いにどう答えたか」までです。理解したことや、仕事ができることの証明ではありません。もう一度教える所を見つける手がかりにお使いください。法律で残すよう決まっている帳簿の代わりにもなりません。</p>
+<h4>公開の前に</h4>
+<p>映り込んだ顔や伝票は「隠す」でぼかせます。公開の前に、最後まで再生して確かめてください。</p>
+<h4>外部のAIに送るもの</h4>
+<p>字幕の下書き・外国語の訳・「声で直す」のため、動画から抜き出した静止画、字幕の文、直しを頼んだ文などを、外部のAIに送ります(何を送るかは、動画ごとに選んだ内容などで変わります。フォルダの名前と動画のタイトルは、いつも送ります)。動画そのものと、動画の音声は送りません。外国語のうち6つの言語の読み上げは、字幕の文を日本マイクロソフトの音声合成に送って作ります。詳しくはプライバシーポリシーをご覧ください。</p>
+<p>人が映る場合の同意は、お客様でお取りください。</p>
+</div></details></div></div></section>
+<footer class="foot"><div class="wrap"><address class="co">
+<p>株式会社メディアーク 代表取締役 林匠海</p>
+<p>〒491-0914 愛知県一宮市花池1丁目21番1号 パラシオン一宮204号室</p>
+<p>電話 0586-50-2761(平日9時〜18時)</p>
+<p>メール info@mediarkmarketing.com</p>
+<p>https://mediarkmarketing.com</p>
+<p class="stop">このページのご案内がご不要でしたら、お電話かメールでお知らせください。以後のご連絡は控えます。</p></address>
+<p class="koe">音声:VOICEVOX:玄野武宏(CV:ガロ)</p><p class="legal"><a href="https://app.mediarkmarketing.com/privacy.html">プライバシーポリシー</a>|<a href="https://app.mediarkmarketing.com/terms.html">利用規約</a></p></div></footer>
+</main></body></html>
