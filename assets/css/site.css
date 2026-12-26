@@ -528,3 +528,6 @@ main, .ft { overflow-x: clip; }
 @media print {
   .hd, .dock, .drawer, .film-bar { display: none !important; }
 }
+
+/* お試しの登録のページを開いた後だけ出す文・ボタン(site.js)。.btn などの display より強くする */
+[data-open][hidden] { display: none !important; }

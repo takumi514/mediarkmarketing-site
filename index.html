@@ -21,7 +21,7 @@
 <link rel="icon" href="/assets/img/icon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/nsj.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=84bf1e4a">
+<link rel="stylesheet" href="/assets/css/site.css?v=2106ecff">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <script type="application/ld+json">
@@ -119,7 +119,9 @@
       <p class="hero-for" data-bx><span class="ib">製造・⁠介護など、</span><span class="ib">​人に​教える​機会の​多い​会社様へ</span></p>
       <h1 id="hero-h" data-bx><span class="ib">新人研修・​安全教育を、</span><br><span class="ib">スマホで​撮って、</span><br><span class="ib"><em>動画マニュアル</em>に。</span></h1>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#contact">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-primary" href="#contact" data-open="0">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-primary" href="https://app.mediarkmarketing.com/signup/?from=hp" data-open="1" hidden>無料でお試し<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="#contact" data-open="1" hidden>お問い合わせ</a>
         <a class="hero-tel" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg><span class="num">0586-50-2761</span><small>平日9時〜18時</small></a>
       </div>
     </div>
@@ -143,7 +145,7 @@
     </div>
     <div>
       <p class="hero-terms" data-bx>まずは<b>​1か月、​無料</b>で​お試し​いただけます。​<span class="ib">お試しは、​1社様につき1回です。</span><span class="ib">​続ける​場合は<b class="num">​月額30,250円⁠(税込)⁠</b>、</span><span class="ib">​初期費用は​かかりません。</span></p>
-      <p class="hero-anime" data-bx><a href="/seizo/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span><span class="ib">製造の会社向けの動画</span><span class="ib">(約1分30秒・音が出ます)</span></span></a></p>
+      <p class="hero-anime" data-bx><a href="/seizo/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span><span class="ib">製造の​会社向けの​動画</span><span class="ib">​(約1分30秒・⁠音が​出ます)</span></span></a></p>
     </div>
   </div>
 </section>
@@ -386,12 +388,12 @@
       <li class="step rv" style="--d:2">
         <div class="step-no"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-gift"/></svg></span><b>03</b></div>
         <h3 data-bx>1か月無料で​お試し</h3>
-        <p data-bx>契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</p>
+        <p data-bx><span data-open="0">契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</span><span data-open="1" hidden>​契約書・⁠ハンコは​不要です。​ホームページから​登録する​場合は、​会社の​情報を​入れ、​届く​メールの​リンクから​会社IDと​暗証番号を​決め、​画面の​利用規約に​同意すると​始まります。</span></p>
       </li>
       <li class="step rv" style="--d:3">
         <div class="step-no"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-doc"/></svg></span><b>04</b></div>
         <h3 data-bx><span class="ib">続けるなら</span><span class="ib">​お申し込み</span></h3>
-        <p data-bx>続ける​場合は、​メールで​お申し込み​ください​<span class="ib">(紙のお申込書でも​承ります)⁠。</span></p>
+        <p data-bx><span data-open="0">続ける​場合は、​メールで​お申し込み​ください​<span class="ib">(紙のお申込書でも​承ります)⁠。</span></span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​<span class="ib">(メール・​紙のお申込書でも​承ります)⁠。</span></span></p>
       </li>
     </ol>
     <p class="flow-note rv" data-bx>続けない​場合は、​期間の​終わりで​そのまま終了。​料金は​かかりません。​<span class="ib">お試しの​条件と​料金は、</span><span class="ib">​すぐ​下の<a href="#price">​「料金」⁠</a>を​ご覧ください。</span></p>
@@ -422,15 +424,17 @@
         <p class="free" data-bx><span class="n num">1か月</span><span class="u">無料</span></p>
         <p class="free-sub" data-bx>お試しは、​1社様につき1回です。</p>
         <ul class="terms">
-          <li data-bx>無料の​期間は、​会社IDと​暗証番号を​お届けした​日から​1か月です​(例:11月10日に​お届け​→12月9日まで)⁠。</li>
-          <li data-bx>契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</li>
+          <li data-bx><span data-open="0">無料の​期間は、​会社IDと​暗証番号を​お届けした​日から​1か月です​(例:11月10日に​お届け​→12月9日まで)⁠。</span><span data-open="1" hidden>​無料の​期間は、​お試しを​始めた​日から​1か月です​(例:11月10日に​始めた​場合→12月9日まで)⁠。</span></li>
+          <li data-bx><span data-open="0">契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</span><span data-open="1" hidden>​契約書・⁠ハンコは​不要です。​ホームページから​登録する​場合は、​会社の​情報を​入れ、​届く​メールの​リンクから​会社IDと​暗証番号を​決め、​画面の​利用規約に​同意すると​始まります。</span></li>
           <li data-bx>続けない​場合は、​期間の​終わりで​そのまま終了。​料金は​かかりません。​データは​30日間​お預かりした​後に​削除します。</li>
-          <li data-bx>続ける​場合は、​メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。​料金は、<b class="num">​月額30,250円⁠(税込)⁠</b>です。</li>
+          <li data-bx><span data-open="0">続ける​場合は、​メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<b class="num">​月額30,250円⁠(税込)⁠</b>です。</li>
         </ul>
       </article>
     </div>
     <div class="price-cta rv">
-      <a class="btn btn-primary" href="#contact">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-primary" href="#contact" data-open="0">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-primary" href="https://app.mediarkmarketing.com/signup/?from=hp" data-open="1" hidden>無料でお試し<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-line" href="#contact" data-open="1" hidden>お問い合わせ</a>
     </div>
   </div>
 </section>
@@ -470,10 +474,10 @@
         <div class="a">
           <p data-bx>会社IDと​暗証番号を​お届けした​日から、​1か月です​(例:11月10日に​お届け​→12月9日まで)⁠。</p>
           <ul class="pts">
-            <li data-bx><b>始め方</b>​契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</li>
+            <li data-bx><b>始め方</b><span data-open="0">​契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</span><span data-open="1" hidden>​契約書・⁠ハンコは​不要です。​ホームページから​登録する​場合は、​会社の​情報を​入れ、​届く​メールの​リンクから​会社IDと​暗証番号を​決め、​画面の​利用規約に​同意すると​始まります。</span></li>
             <li data-bx><b>使える​機能</b>動画の​作成から​社員の方の​視聴まで、​全機能を​そのまま​お試し​いただけます。</li>
             <li data-bx><b>続けない​場合</b>期間の​終わりで​そのまま​終了し、​料金は​かかりません。​データは​30日間​お預かりした​後に​削除します。</li>
-            <li data-bx><b>続ける​場合</b>メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。​料金は、<span class="num">​月額30,250円⁠(税込)⁠</span>です。​お試し中に​申し込めば、​動画は​そのまま​使え、​料金は​最終日の​翌日からです​(最初の​月は​日割り)⁠。</li>
+            <li data-bx><b>続ける​場合</b><span data-open="0">メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<span class="num">​月額30,250円⁠(税込)⁠</span>です。​お試し中に​申し込めば、​動画は​そのまま​使え、​料金は​最終日の​翌日からです​(最初の​月は​日割り)⁠。</li>
             <li data-bx><b>回数</b>お試しは、​1社様につき1回です。</li>
           </ul>
         </div>
@@ -618,7 +622,7 @@
   <a class="btn btn-line" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg>電話する</a>
   <a class="btn btn-primary" href="/#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a>
 </div>
-<script src="/assets/js/site.js?v=1b35ff6d" defer></script>
+<script src="/assets/js/site.js?v=22c2f216" defer></script>
 
 </body>
 </html>
