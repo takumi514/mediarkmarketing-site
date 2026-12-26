@@ -113,6 +113,23 @@
     });
   }
 
+  /* ---- お試しの登録のページを開いた後だけ、「無料のお試しを始める」と申込みの案内の新しい文を出す ----
+     げんば動画スタジオに「開いているか」だけを聞く(送る物は無い)。開いていない・つながらない時は、今の文のまま。
+     手元の確認は ?signup=1 で新しい文を出す。 */
+  (function () {
+    var parts = document.querySelectorAll('[data-open]');
+    if (!parts.length) return;
+    var flip = function () {
+      for (var i = 0; i < parts.length; i++) parts[i].hidden = parts[i].getAttribute('data-open') !== '1';
+    };
+    if (/[?&]signup=1/.test(location.search)) { flip(); return; }
+    if (!window.fetch) return;
+    fetch('https://app.mediarkmarketing.com/api/signup/status', { headers: { 'Accept': 'application/json' } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.open) flip(); })
+      .catch(function () {});
+  })();
+
   /* ---- 送信完了の画面:確認用の版から来た時の知らせ ---- */
   if (/[?&]preview=1/.test(location.search)) root.classList.add('is-preview');
 })();
