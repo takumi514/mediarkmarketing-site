@@ -1,0 +1,68 @@
+/* 製造のページだけの見た目。page.css の後に読む(介護・人材派遣には効かない)。
+   スマホで年配の方が楽に読めるように、本文18px・注16px。字の大きさは 16・18・22・28 の4段。 */
+.seizo { font-size:18px; }
+.seizo .wrap { padding-left:18px; padding-right:18px; }
+.seizo h1, .seizo h2 { font-size:clamp(21px, 6.9vw, 28px); line-height:1.4; }
+.seizo .eyebrow { font-size:18px; line-height:1.5; }
+.seizo .lead, .seizo .p, .seizo .free, .seizo .free b, .seizo figcaption, .seizo .vlabel, .seizo .facts p, .seizo summary, .seizo details p { font-size:18px; line-height:1.7; }
+.seizo .small, .seizo .about-in p, .seizo .co p, .seizo .koe, .seizo .legal { font-size:16px; line-height:1.7; }
+.seizo .steps b, .seizo h3, .seizo .btn { font-size:22px; }
+.seizo .about-in h4 { font-size:18px; }
+.seizo .steps li { padding:12px 0; }
+
+/* 1 入口:現場の写真→見出し→ボタン */
+.seizo .hero { padding:0 0 28px; }
+.photo { position:relative; }
+.photo img { width:100%; height:auto; }
+.photo span { position:absolute; right:0; bottom:0; padding:2px 8px; background:rgba(11,29,58,.72); color:#fff; font-size:14px; line-height:1.5; }
+.hero-t { padding:14px 18px 0; }
+.seizo .hero .lead { margin-top:8px; }
+.seizo .hero .free { margin-top:14px; }
+.seizo .btns { margin-top:16px; gap:10px; }
+.seizo .btn { min-height:64px; padding:8px 12px; }
+/* 電話を主に。メールは白地に同じ色の枠 */
+.seizo .btn + .btn { background:#fff; color:var(--accent); border:2px solid var(--accent); font-size:18px; }
+.seizo .btn + .btn:hover { background:#fdf3ec; }
+.seizo .movie { padding:24px 0 28px; }
+.seizo .movie .vlabel { margin:0; }
+
+/* 2 記録簿 */
+.seizo .fact { margin:20px 0 0; padding-top:16px; border-top:1px solid rgba(255,255,255,.35); font-size:18px; font-weight:700; line-height:1.7; }
+.seizo .cond { margin-top:12px; font-weight:400; }
+.seizo .rec .cond, .seizo .rec .sample { color:#e7eefa !important; }
+
+.seizo .btn span.nw { display:inline; }
+.seizo .co a { color:#fff; }
+.seizo .about-in a { color:var(--navy); }
+@media (max-width:350px) { .seizo h1, .seizo h2 { font-size:20px; } .seizo .btn { font-size:19px; } }
+
+@media (max-width:899px) {
+  .seizo figure.edit { display:block; }
+  /* 全員の一覧は、上の5人までを行の境目で切って見せる(写真は同じ物) */
+  .seizo .r1 .shot img { aspect-ratio:354 / 407; object-fit:cover; object-position:top; }
+  .seizo .s { padding:32px 0; }
+  .seizo .movie { padding:24px 0 28px; }
+  /* 表は、項目の下に中身を置く(1行に入る字を増やす) */
+  .seizo .tbl, .seizo .tbl tbody, .seizo .tbl tr, .seizo .tbl th, .seizo .tbl td { display:block; width:auto; }
+  .seizo .tbl th { padding:8px 14px; font-size:18px; border-bottom:0; }
+  .seizo .tbl td { padding:10px 14px 14px; font-size:18px; }
+}
+@media (min-width:900px) {
+  .seizo .wrap { max-width:1200px; padding-left:32px; padding-right:32px; }
+  .seizo .hero { padding:40px 0 48px; }
+  .hero-g { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); gap:48px; align-items:center; max-width:1200px; margin:0 auto; padding:0 32px; }
+  .hero-t { order:-1; padding:0; }
+  .photo { border-radius:var(--r3); overflow:hidden; }
+  .photo img { aspect-ratio:3/2; object-fit:cover; }
+  .seizo .hero h1 { font-size:36px; }
+  .seizo .hero .btns { margin-top:22px; }
+  .seizo .movie, .seizo .s { padding:52px 0; }
+  .seizo h2 { font-size:34px; max-width:none; }
+  .seizo .movie .film { max-width:1040px; }
+  .seizo .r1 figure { width:100%; }
+  .seizo .r1.c-seizo { --cut:1036; }
+  .seizo .r23 figcaption { min-height:0; }
+  .seizo .tbl th, .seizo .tbl td { font-size:18px; }
+  .seizo .tbl th { width:7em; }
+}
+@media (min-width:900px) and (max-width:1100px) { .seizo .hero h1 { font-size:28px; } .hero-g { gap:28px; } }
