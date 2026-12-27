@@ -21,7 +21,7 @@
 <link rel="icon" href="/assets/img/icon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/nsj.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=2106ecff">
+<link rel="stylesheet" href="/assets/css/site.css?v=15e57a2b">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 </head>
@@ -64,6 +64,8 @@
     <g id="i-box" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></g>
     <g id="i-chat" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5h15a2 2 0 0 1 2 2v8.500a2 2 0 0 1-2 2h-7.500L7 21v-4H4.500a2 2 0 0 1-2-2V6.500a2 2 0 0 1 2-2z"/><path d="M8 9.500h8M8 13h5"/></g>
     <g id="i-hide" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 5.7A9.800 9.800 0 0 1 12 5.500c6 0 9.500 6.500 9.500 6.500a17.300 17.300 0 0 1-2.600 3.400M6.400 6.900C3.900 8.600 2.500 12 2.500 12S6 18.500 12 18.500c1.600 0 3-.400 4.300-1.100"/><path d="M9.900 9.900a3 3 0 0 0 4.200 4.200"/><path d="M3.500 3.500l17 17"/></g>
+    <g id="i-mic" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.500" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></g>
+    <g id="i-quiz" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 6.500l1.500 1.500 3-3M3.500 16.500l1.500 1.500 3-3M12 7h8.500M12 17h8.500"/></g>
     <g id="i-ask" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M9.600 9.500a2.500 2.500 0 0 1 4.800.800c0 1.700-2.400 2.200-2.400 3.700"/><path d="M12 17v.3"/></g>
   </defs>
 </svg>
@@ -220,8 +222,10 @@
   <p class="copy">© MEDIARK Inc. 2026</p>
 </footer>
 <div class="dock" id="dock" aria-label="お問い合わせ">
-  <a class="btn btn-line" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg>電話する</a>
-  <a class="btn btn-primary" href="/#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a>
+  <a class="btn btn-line" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg>電話<span data-open="0">する</span></a>
+  <a class="btn btn-line" href="/#contact" data-open="1" hidden>お問い合わせ</a>
+  <a class="btn btn-primary" href="https://app.mediarkmarketing.com/signup/?from=hp" data-open="1" hidden>無料でお試し</a>
+  <a class="btn btn-primary" href="/#contact" data-open="0"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a>
 </div>
 <script src="/assets/js/site.js?v=22c2f216" defer></script>
 

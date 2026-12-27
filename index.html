@@ -21,7 +21,7 @@
 <link rel="icon" href="/assets/img/icon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/nsj.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=2106ecff">
+<link rel="stylesheet" href="/assets/css/site.css?v=15e57a2b">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
 
 <script type="application/ld+json">
@@ -70,6 +70,8 @@
     <g id="i-box" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/></g>
     <g id="i-chat" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5h15a2 2 0 0 1 2 2v8.500a2 2 0 0 1-2 2h-7.500L7 21v-4H4.500a2 2 0 0 1-2-2V6.500a2 2 0 0 1 2-2z"/><path d="M8 9.500h8M8 13h5"/></g>
     <g id="i-hide" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.9 5.7A9.800 9.800 0 0 1 12 5.500c6 0 9.500 6.500 9.500 6.500a17.300 17.300 0 0 1-2.600 3.400M6.400 6.900C3.900 8.600 2.500 12 2.500 12S6 18.500 12 18.500c1.600 0 3-.400 4.300-1.100"/><path d="M9.900 9.900a3 3 0 0 0 4.200 4.200"/><path d="M3.500 3.500l17 17"/></g>
+    <g id="i-mic" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.500" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></g>
+    <g id="i-quiz" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 6.500l1.500 1.500 3-3M3.500 16.500l1.500 1.500 3-3M12 7h8.500M12 17h8.500"/></g>
     <g id="i-ask" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M9.600 9.500a2.500 2.500 0 0 1 4.800.800c0 1.700-2.400 2.200-2.400 3.700"/><path d="M12 17v.3"/></g>
   </defs>
 </svg>
@@ -126,7 +128,7 @@
       </div>
     </div>
     <figure class="hero-visual">
-      <div class="shot"><picture><source media="(max-width: 599px)" srcset="/assets/img/n-list-sp-800.webp" width="800" height="417"><img src="/assets/img/n-list-960.webp" srcset="/assets/img/n-list-960.webp 960w, /assets/img/n-list-1600.webp 1600w" sizes="(min-width: 1080px) 640px, 92vw" width="1600" height="922" fetchpriority="high" decoding="async" alt="パソコンの編集画面。右上に「動画をアップロード」のボタンがあり、フォルダと動画の一覧が並んでいる"></picture></div>
+      <div class="shot"><picture><source media="(max-width: 599px)" srcset="/assets/img/n-list-sp-800.webp" width="800" height="443"><img src="/assets/img/n-list-960.webp" srcset="/assets/img/n-list-960.webp 960w, /assets/img/n-list-1600.webp 1600w" sizes="(min-width: 1080px) 640px, 92vw" width="1600" height="922" fetchpriority="high" decoding="async" alt="パソコンの編集画面。右上に「動画をアップロード」のボタンがあり、フォルダと動画の一覧が並んでいる"></picture></div>
       <figcaption data-bx><span class="ib">※画面は​見本の​データです</span><span class="ib">​(見本の​会社・⁠見本の​名前)⁠。</span></figcaption>
     </figure>
   </div>
@@ -145,7 +147,7 @@
     </div>
     <div>
       <p class="hero-terms" data-bx>まずは<b>​1か月、​無料</b>で​お試し​いただけます。​<span class="ib">お試しは、​1社様につき1回です。</span><span class="ib">​続ける​場合は<b class="num">​月額30,250円⁠(税込)⁠</b>、</span><span class="ib">​初期費用は​かかりません。</span></p>
-      <p class="hero-anime" data-bx><a href="/seizo/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span><span class="ib">製造の​会社向けの​動画</span><span class="ib">​(約1分30秒・⁠音が​出ます)</span></span></a></p>
+      <p class="hero-anime" data-bx><a class="btn btn-line" href="/seizo/"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>製造の​会社向けの​動画</a><small>約1分30秒・⁠音が​出ます</small></p>
     </div>
   </div>
 </section>
@@ -218,17 +220,20 @@
         <p class="feat-no" data-bx><b>02</b>仕上げる</p>
         <h3 data-bx><span class="ib">字幕も​読み上げも、</span><span class="ib">​AIが​下書き。</span></h3>
         <p data-bx>動画を​選ぶと、​「この​動画で、​AIに​してほしい​こと」⁠が​出ます。​はじめは、​むだな​所を​切る・​字幕・​読み上げの3つ。​そのままで​良ければ​「この​内容で​作る」⁠を​押すだけです​(まとめの​表・⁠顔や​伝票を​隠す・⁠見る方の​言葉も、​ここで​選べます)⁠。​AIが​下書きを​作り、​危な​そうな​場面には、​注意マークの​案も​付けます。​あとは​「仕上げの画面」⁠で​再生して​確かめ、​直したい所だけ​直して​「保存して​公開する」⁠を​押します。</p>
+        <p data-bx>パソコンなら、​声で頼んでも​直せます​(字幕・​切る・​隠す・​囲むなど)⁠。​隠す・⁠囲む​場所は、​手で​合わせられます。</p>
         <p class="feat-note" data-bx>AIが​作るのは​下書きです。​公開の​前に、​必ず​御社の​担当の​方が​確かめてください。​字幕の​文を​書き換えると、​読み上げも​作り直します。</p>
         <dl class="tabs5">
-          <dt data-bx>仕上げの画面の、​3つの​タブで​できること</dt>
+          <dt data-bx>パソコンの​仕上げの画面の、​5つの​タブで​できること</dt>
+          <dd data-bx><b>カット・⁠拡大</b>いらない​所を​切る、​場面を​入れ替える、​細かい所を​大きく​見せる</dd>
           <dd data-bx><b>字幕</b>文の​書き換え、​出る​時間の​調整、​長い文を​2つに​分ける</dd>
-          <dd data-bx><b>マーク</b>注意・​危険マーク、​赤い枠</dd>
-          <dd data-bx><b>ほかの​直し</b>写真・⁠表を​出す、​映り​込んだ​顔や​伝票を​隠す、​いらない​所を​切る、​元の​音の​大きさを​変える</dd>
+          <dd data-bx><b>画像・⁠表</b>写真・⁠図・⁠表を、​動画の​中に出す</dd>
+          <dd data-bx><b>マーク</b>注意・​危険マーク、​赤い枠、​映り​込んだ​顔や​伝票を隠す</dd>
+          <dd data-bx><b>確認の問い</b>​動画を​見終わった​後に​答える​問いを​付ける</dd>
         </dl>
       </div>
       <div class="feat-vis">
-        <div class="shot"><img src="/assets/img/n-editor-960.webp" srcset="/assets/img/n-editor-960.webp 960w, /assets/img/n-editor-1600.webp 1600w" sizes="(min-width: 900px) 680px, 92vw" width="1600" height="922" loading="lazy" decoding="async" alt="パソコンの「仕上げの画面」。左に動画と字幕の時間の帯、右に字幕の札が並び、上に「保存して公開する」のボタンがある"></div>
-        <p class="vis-note" data-bx>※画面は​見本の​データです。</p>
+        <div class="shot"><picture><source media="(max-width: 599px)" srcset="/assets/img/n-editor-sp-800.webp" width="800" height="1139"><img src="/assets/img/n-editor-960.webp" srcset="/assets/img/n-editor-960.webp 960w, /assets/img/n-editor-1600.webp 1600w" sizes="(min-width: 900px) 680px, 92vw" width="1600" height="922" loading="lazy" decoding="async" alt="パソコンの「仕上げの画面」。溶接の動画に「危険」のマークと赤い字幕が付いている。右にカット・拡大、字幕、画像・表、マーク、確認の問いの5つのタブが並ぶ"></picture></div>
+        <p class="vis-note" data-bx><span class="ib">※パソコンの​画面です​(見本の​データ)⁠。</span><span class="ib">​スマホや​業種に​よって、​並びが​変わります。</span></p>
       </div>
     </article>
 
@@ -256,18 +261,19 @@
       <div class="feat-txt rv">
         <p class="feat-no" data-bx><b>04</b>確かめる</p>
         <h3 data-bx><span class="ib">教えた​後も、</span><span class="ib">​確かめられます。</span></h3>
-        <p data-bx>社員ごとの​暗証番号で​見た分は、​だれが​見たか・⁠まだかが、​動画ごと・⁠1人ずつに​分かります。​分からない​所は、​社員の方が、​動画の​その​場面から​一言​送れます。</p>
+        <p data-bx>社員ごとの​暗証番号で​見た分は、​「受講済み・​受講中・​未受講」⁠が、​動画ごと・⁠1人ずつに​分かります。​「教育の​記録」⁠の​画面に、​自動で​残ります。</p>
         <dl class="tabs5 is-check">
-          <dd data-bx><b>期限を​決めて、​「まだ」⁠の​人にだけ声を​かける</b>​動画ごとに​期限を​決めると、​まだ​見ていない​人が​一覧に​出ます。​期限が​近い​人・⁠過ぎた​人の​スマホの​画面にも、​お知らせが​出ます​(メールなどは​送りません)⁠。</dd>
+          <dd data-bx><b>確認の問いで、​もう一度​教える​所を​見つける</b>​動画ごとに、​選んで​答える​問いを​付けられます。​見終わった​後に​スマホで​答え、​何問正解したかも、​教育の​記録に​残ります。</dd>
+          <dd data-bx><b>期限を​決めて、​見終わっていない​人にだけ声を​かける</b>​動画ごとに​期限を​決めると、​見終わっていない​人が​一覧に​出ます。​期限が​近い​人・⁠過ぎた​人の​スマホの​画面にも、​お知らせが​出ます​(メールなどは​送りません)⁠。</dd>
           <dd data-bx><b>記録を、​Excelや​紙に​出す</b>だれが・​いつ・​どの​動画を​最後まで​見たかを、​1人ずつと​動画ごとに​出せます。​会社名・⁠期間・⁠出した​日が​入ります。​印刷の​画面で、​PDFにも​保存できます。</dd>
           <dd data-bx><b>分からない​所が、​その​場面から​届く</b>​社員の方が、​動画を​見ながら​「ここが分からない」⁠を​押して、​一言​送れます。​担当の​方は、​その​場面を​見て​返事を​書けます。​日本語以外で​書かれた​文は​日本語に​訳して​届き、​返事は​その方が​選んだ​言葉に​訳して​届きます。</dd>
         </dl>
         <p class="feat-note" data-bx>※名前で​分かるのは、​社員ごとの​暗証番号を​配った​場合です。​この​番号で​見た分は、​記録が​残ります​(記録を​止める​設定は​ありません)⁠。​社員の方には、​見た​記録が​残る​ことを​前もって​お伝えください。​記録したくない​場合は、​全員共通の​番号だけで​お使い​いただけます。</p>
-        <p class="feat-note" data-bx>※見たか​どうかの​記録で、​内容を​理解したかは​分かりません。​法令で​作る​記録の​代わりには​なりません。​出した​記録を​元請けなど​社外に​渡す時は、​先に、​記録に​載っている​社員の方の​同意を​取ってください。​出した​ファイルは、​当社の​サーバーには​残りません。</p>
+        <p class="feat-note" data-bx>※見たか​どうかの​記録と​問いの​答えだけで、​内容を​理解したかは​分かりません。​法令で​作る​記録の​代わりには​なりません。​出した​記録を​元請けなど​社外に​渡す時は、​先に、​記録に​載っている​社員の方の​同意を​取ってください。​出した​ファイルは、​当社の​サーバーには​残りません。</p>
         <p class="feat-note" data-bx>※訳は​機械の​訳です。​書き込みは、​けが・​事故などの​急ぎの​連絡には​使わないよう、​社員の方に​お伝えください。​書き込みは、​書いた​日から​1年で​消えます。​使うか​どうかは、​会社ごとに​選べます。</p>
       </div>
       <div class="feat-vis">
-        <div class="shot"><picture><source media="(max-width: 599px)" srcset="/assets/img/n-who-sp-720.webp" width="720" height="389"><img src="/assets/img/n-who-960.webp" srcset="/assets/img/n-who-960.webp 960w, /assets/img/n-who-1600.webp 1600w" sizes="(min-width: 900px) 680px, 92vw" width="1600" height="922" loading="lazy" decoding="async" alt="「教育の記録」の画面。動画の視聴未完了者の人数、期限を過ぎた方、部署ごとの視聴状況が出ている"></picture></div>
+        <div class="shot"><picture><source media="(max-width: 599px)" srcset="/assets/img/n-who-sp-720.webp" width="720" height="745"><img src="/assets/img/n-who-960.webp" srcset="/assets/img/n-who-960.webp 960w, /assets/img/n-who-1600.webp 1600w" sizes="(min-width: 900px) 680px, 92vw" width="1600" height="1586" loading="lazy" decoding="async" alt="「教育の記録」の画面。1本の動画について、見終わっていない人の数と、1人ずつの受講済み・受講中・未受講が出ている"></picture></div>
         <p class="vis-note" data-bx><span class="ib">※画面は​見本の​データです</span><span class="ib">​(見本の​会社・⁠見本の​名前)⁠。</span></p>
       </div>
     </article>
@@ -294,7 +300,11 @@
     <p class="exs-note" data-bx>動画の​題は​例です。​画面は​見本です​(⁠「外国の​方・⁠応援の​方に」⁠は、​ポルトガル語の​字幕を​選んだ所)⁠。</p>
     <div class="band-top rv">
       <p class="band-terms" data-bx>まずは<b>​1か月、​無料</b>で​お試し​ください。​<a class="terms-link" href="#price"><span class="ib">お試しの​条件と​料金を見る</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chev"/></svg></a></p>
-      <a class="btn btn-primary" href="#contact">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <div class="band-cta">
+        <a class="btn btn-primary" href="#contact" data-open="0">無料お試し・お問い合わせ<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-primary" href="https://app.mediarkmarketing.com/signup/?from=hp" data-open="1" hidden>無料でお試し<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line" href="#contact" data-open="1" hidden>お問い合わせ</a>
+      </div>
     </div>
   </div>
 </section>
@@ -338,6 +348,7 @@
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-cut"/></svg></span><div><h4>むだな所を切る</h4><p data-bx>始めと​終わりの、​作業していない​所を​切ります。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sub"/></svg></span><div><h4>字幕の下書き</h4><p data-bx>字幕の​下書きを​AIが​作ります。​画面で​直せます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-voice"/></svg></span><div><h4>読み上げ音声</h4><p data-bx>字幕を​読み上げる​音声を​作ります。​文を​書き換えると、​作り直します。</p></div></li>
+          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-mic"/></svg></span><div><h4>声で直す</h4><p data-bx>パソコンで、​声で頼んで​直せます​(字幕・​切る・​隠す・​囲むなど)⁠。​隠す・⁠囲む​場所は、​手で​合わせられます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-warn"/></svg></span><div><h4>注意・危険マーク</h4><p data-bx>気を​付ける​所に、​「注意」​「危険」⁠の​マークと​赤い​枠を​出せます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-img"/></svg></span><div><h4>画像・表</h4><p data-bx>写真・⁠図・⁠表を、​動画の​中に​大きく​出せます。​まとめの​表は、​AIが​作ります。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-hide"/></svg></span><div><h4>隠す</h4><p data-bx>映り​込んだ​顔や​伝票を、​ぼかせます。​最後は、​ご自分の​目で​確かめてください。</p></div></li>
@@ -350,16 +361,17 @@
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-globe"/></svg></span><div><h4>9か国語の字幕と読み上げ</h4><p data-bx>会社が​選んだ​言葉を、​見る​方が、​ログインの​画面などで​選べます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span><div><h4>続けて再生</h4><p data-bx>フォルダの​動画を、​まとめて​続けて​再生できます。​朝礼でも​使えます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-key"/></svg></span><div><h4>社員ごとの暗証番号</h4><p data-bx>1,000人まで​発行できます。​<span class="ib">全員共通の​番号も</span>​使えます。</p></div></li>
+          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-quiz"/></svg></span><div><h4>確認の問い</h4><p data-bx>見終わった​後に、​スマホで​答えます。​何問正解したかも、​教育の​記録に​残ります。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-ask"/></svg></span><div><h4>「ここが分からない」の書き込み</h4><p data-bx>社員の方が、​動画の​場面に​付けて​一言​送れます。​返事も​書けます。</p></div></li>
         </ul>
       </section>
       <section class="fn-col rv" style="--d:2">
         <h3 data-bx><span>管理する</span>​動画を​管理する</h3>
         <ul>
-          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-users"/></svg></span><div><h4>だれが見たか</h4><p data-bx>社員ごと・​動画ごとに、​「見た・​途中・​まだ」⁠が​分かります。</p></div></li>
-          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg></span><div><h4>期限とお知らせ</h4><p data-bx>動画ごとに​期限を​決め、​まだ​見ていない​人が​分かります。</p></div></li>
+          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-users"/></svg></span><div><h4>だれが見たか</h4><p data-bx>社員ごと・​動画ごとに、​「受講済み・​受講中・​未受講」⁠が​分かります。</p></div></li>
+          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg></span><div><h4>期限とお知らせ</h4><p data-bx>動画ごとに​期限を​決め、​見終わっていない​人が​分かります。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-doc"/></svg></span><div><h4>記録を出す</h4><p data-bx>だれが・⁠いつ​見たかを、​Excelや​印刷で​出せます。</p></div></li>
-          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-chart"/></svg></span><div><h4>視聴データ</h4><p data-bx>見られた​回数・⁠最後まで​見た​割合などが、​会社全体で​分かります。</p></div></li>
+          <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-chart"/></svg></span><div><h4>教育の記録</h4><p data-bx>動画の​受講に、​対面や​実技の​教育も​書き足せます。​教育ごと・⁠1人ずつに​見られます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-folder"/></svg></span><div><h4>フォルダ分け</h4><p data-bx>作業ごとに、​フォルダで​分けられます。</p></div></li>
           <li class="fn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-cloud"/></svg></span><div><h4>保存容量100GB</h4><p data-bx>1社あたり​100GBまで。​動画の​本数に​上限は​ありません。</p></div></li>
         </ul>
@@ -392,8 +404,8 @@
       </li>
       <li class="step rv" style="--d:3">
         <div class="step-no"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-doc"/></svg></span><b>04</b></div>
-        <h3 data-bx><span class="ib">続けるなら</span><span class="ib">​お申し込み</span></h3>
-        <p data-bx><span data-open="0">続ける​場合は、​メールで​お申し込み​ください​<span class="ib">(紙のお申込書でも​承ります)⁠。</span></span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​<span class="ib">(メール・​紙のお申込書でも​承ります)⁠。</span></span></p>
+        <h3 data-bx><span class="ib">続けるなら</span><span class="ib">​お申込み</span></h3>
+        <p data-bx><span data-open="0">続ける​場合は、​メールで​お申込み​ください​<span class="ib">(紙のお申込書でも​承ります)⁠。</span></span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​<span class="ib">(メール・​紙のお申込書でも​承ります)⁠。</span></span></p>
       </li>
     </ol>
     <p class="flow-note rv" data-bx><span data-open="1" hidden>お電話・⁠メールでの​<span class="ib">ご相談からも​始められます。</span><br></span>続けない​場合は、​期間の​終わりで​そのまま終了。​料金は​かかりません。​<span class="ib">お試しの​条件と​料金は、</span><span class="ib">​すぐ​下の<a href="#price">​「料金」⁠</a>を​ご覧ください。</span></p>
@@ -427,7 +439,7 @@
           <li data-bx><span data-open="0">無料の​期間は、​会社IDと​暗証番号を​お届けした​日から​1か月です​(例:11月10日に​お届け​→12月9日まで)⁠。</span><span data-open="1" hidden>​無料の​期間は、​会社IDと​暗証番号を​決めた​日から​1か月です​(例:11月10日に​始めると、​12月9日まで)⁠。</span></li>
           <li data-bx><span data-open="0">契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</span><span data-open="1" hidden>​契約書・⁠ハンコは​不要です。​ホームページから​登録する​場合は、​会社の​情報を​入れ、​届く​メールの​リンクから​会社IDと​暗証番号を​決め、​画面の​利用規約に​同意すると​始まります。</span></li>
           <li data-bx>続けない​場合は、​期間の​終わりで​そのまま終了。​料金は​かかりません。​データは​30日間​お預かりした​後に​削除します。</li>
-          <li data-bx><span data-open="0">続ける​場合は、​メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<b class="num">​月額30,250円⁠(税込)⁠</b>です。</li>
+          <li data-bx><span data-open="0">続ける​場合は、​メールで​お申込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​続ける​場合は、​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<b class="num">​月額30,250円⁠(税込)⁠</b>です。</li>
         </ul>
       </article>
     </div>
@@ -478,7 +490,7 @@
             <li data-bx><b>始め方</b><span data-open="0">​契約書・⁠ハンコは​不要です。​最初の​ログインで、​画面の​利用規約に​同意するだけで​始まります。</span><span data-open="1" hidden>​契約書・⁠ハンコは​不要です。​ホームページから​登録する​場合は、​会社の​情報を​入れ、​届く​メールの​リンクから​会社IDと​暗証番号を​決め、​画面の​利用規約に​同意すると​始まります。</span></li>
             <li data-bx><b>使える​機能</b>動画の​作成から​社員の方の​視聴まで、​全機能を​そのまま​お試し​いただけます。</li>
             <li data-bx><b>続けない​場合</b>期間の​終わりで​そのまま​終了し、​料金は​かかりません。​データは​30日間​お預かりした​後に​削除します。</li>
-            <li data-bx><b>続ける​場合</b><span data-open="0">メールで​お申し込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<span class="num">​月額30,250円⁠(税込)⁠</span>です。​お試し中に​申し込めば、​動画は​そのまま​使え、​料金は​最終日の​翌日からです​(最初の​月は​日割り)⁠。</li>
+            <li data-bx><b>続ける​場合</b><span data-open="0">メールで​お申込み​ください​(紙のお申込書でも​承ります)⁠。</span><span data-open="1" hidden>​お試し中の​画面の​「申し込む」⁠ボタンから​申し込めます​(メール・​紙のお申込書でも​承ります)⁠。</span>​料金は、<span class="num">​月額30,250円⁠(税込)⁠</span>です。​お試し中に​申し込めば、​動画は​そのまま​使え、​料金は​最終日の​翌日からです​(最初の​月は​日割り)⁠。</li>
             <li data-bx><b>回数</b>お試しは、​1社様につき1回です。</li>
           </ul>
         </div>
@@ -517,7 +529,7 @@
           <p data-bx>最低利用期間・​違約金は​ありません。</p>
           <ul class="pts">
             <li data-bx><b>お試し中</b>​何もしなければ、​期間の​終わりで​そのまま​終了し、​料金は​かかりません。</li>
-            <li data-bx><b>ご契約後</b>やめたい​月の​前の​月の​末日までに、​メールか​書面で​ご連絡ください。​その月の​末日で​終了します​(例:12月末で​やめる​時は、​11月30日まで)⁠。</li>
+            <li data-bx><b>ご契約後</b>やめたい​月の​前の​月の​末日までに、​メールか​郵送で​ご連絡ください。​その月の​末日で​終了します​(例:12月末で​やめる​時は、​11月30日まで)⁠。</li>
             <li data-bx><b>終了後の​データ</b>終了から​30日間は、​動画を​ダウンロードできます。​その後は​削除し、​元に​戻せません。</li>
           </ul>
         </div>
@@ -620,8 +632,10 @@
   <p class="copy">© MEDIARK Inc. 2026</p>
 </footer>
 <div class="dock" id="dock" aria-label="お問い合わせ">
-  <a class="btn btn-line" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg>電話する</a>
-  <a class="btn btn-primary" href="/#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a>
+  <a class="btn btn-line" href="tel:0586502761"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tel"/></svg>電話<span data-open="0">する</span></a>
+  <a class="btn btn-line" href="/#contact" data-open="1" hidden>お問い合わせ</a>
+  <a class="btn btn-primary" href="https://app.mediarkmarketing.com/signup/?from=hp" data-open="1" hidden>無料でお試し</a>
+  <a class="btn btn-primary" href="/#contact" data-open="0"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a>
 </div>
 <script src="/assets/js/site.js?v=22c2f216" defer></script>
 
