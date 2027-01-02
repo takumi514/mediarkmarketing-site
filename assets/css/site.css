@@ -481,6 +481,7 @@ main, .ft { overflow-x: clip; }
 .co dt { color: rgba(255, 255, 255, .62); font-weight: 700; white-space: nowrap; }
 .co dd a[href^="mailto:"] { font-size: clamp(14px, 3.9vw, 16px); white-space: nowrap; }   /* 狭い画面でも、メールアドレスを1行に */
 .co dd a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255, 255, 255, .4); }
+.co-note { margin-top: 16px; font-size: 14px; line-height: 1.8; color: rgba(255, 255, 255, .7); }
 .ft-nav h2 { font-size: 14px; font-weight: 800; color: rgba(255, 255, 255, .62); letter-spacing: .1em; }
 .ft-nav ul { margin-top: 10px; display: grid; gap: 2px; }
 .ft-nav a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; color: #fff; }
